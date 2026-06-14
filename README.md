@@ -77,19 +77,19 @@ The models were evaluated using:
 
 ### Species Distribution
 
-![Species Distribution](screenshots/species_distribution.png)
+![Species Distribution](species_distribution.png)
 
 ### Correlation Heatmap
 
-![Heatmap](screenshots/heatmap.png)
+![Heatmap](heatmap.png)
 
 ### Radar Chart
 
-![Radar Chart](screenshots/radar_chart.png)
+![Radar Chart](radarchart.png)
 
 ### Feature Importance Analysis
 
-![Feature Importance](screenshots/feature_importance.png)
+![Feature Importance](feature_importance.png)
 
 ---
 
